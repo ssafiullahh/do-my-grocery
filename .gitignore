@@ -1,0 +1,7 @@
+# Keep grocery photos and run-specific results out of version control.
+# These may contain personal information.
+input/*
+!input/.gitkeep
+
+output/*
+!output/.gitkeep
